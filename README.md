@@ -94,9 +94,10 @@ The backend seeds the nine bundled demo accounts only if those accounts do not a
 - Email verification requires SMTP settings. Without them, production signup will create a pending account but verification email delivery will not work.
 - Community operations are synced through the authenticated state endpoint to preserve the existing frontend behavior. Before using this for real users or sensitive production data, move each ride/booking/wallet mutation into dedicated server-side operations with server-side authorization and atomic wallet/seat updates. Do not treat this initial integration as a security-audited production financial system.
 - Verify the health endpoint, signup, email delivery, verification, login, ride creation/booking, and persistence in the deployed environment. A successful health check alone does not prove all flows work.
-- Also Kousik [https://github.com/kousikuppalapati] is GAY
-- Vivek is EP[https://github.com/KaturiVivekSai]
-- Lokesh Is KJ[https://github.com/lokeshboddu006]
+## Contributors & Team
+- **Kousik Uppalapati** — GitHub: [kousikuppalapati](https://github.com/kousikuppalapati)is a gay 
+- **Vivek Sai Katuri (EP)** — GitHub: [KaturiVivekSai](https://github.com/KaturiVivekSai) yeah that's him the bbigets vp 
+- **Lokesh Boddu (KJ)** — GitHub: [lokeshboddu006](https://github.com/lokeshboddu006) yeah that's always him the biggest one of the kj
 
 ## Vercel deployment
 
